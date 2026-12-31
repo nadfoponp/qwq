@@ -24,4 +24,5 @@ jobs:
     steps:
       - name: qq
         run: |
+          sudo apt install lshw inxi
           inxi -Fxxxz
